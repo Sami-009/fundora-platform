@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fundoraGrad" x1="6" y1="58" x2="58" y2="6" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="55%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="fundoraGlow" x1="18" y1="18" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.8" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E1B4B" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Background rounded squircle for standalone icon/favicon -->
+  <rect width="64" height="64" rx="16" fill="#0F172A" />
+  
+  <!-- Subtle inner ambient highlight -->
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="white" stroke-opacity="0.08" stroke-width="1.5" />
+
+  <!-- Upward growth primary stroke: Modern stylized continuous 'F' curve with upward trajectory -->
+  <g filter="url(#softShadow)">
+    <!-- Primary ascending spine -->
+    <path
+      d="M19 46V22C19 18.134 22.134 15 26 15H43C45.2091 15 47 16.7909 47 19C47 21.2091 45.2091 23 43 23H27V46C27 48.2091 25.2091 50 23 50C20.7909 50 19 48.2091 19 46Z"
+      fill="url(#fundoraGrad)"
+    />
+    
+    <!-- Dynamic forward connection wing (founder to investor bridge) -->
+    <path
+      d="M26 30H39C41.2091 30 43 31.7909 43 34C43 36.2091 41.2091 38 39 38H26V30Z"
+      fill="url(#fundoraGlow)"
+    />
+
+    <!-- Intelligence convergence point (ascending beacon) -->
+    <circle cx="45" cy="19" r="4.5" fill="#38BDF8" />
+    <circle cx="45" cy="19" r="2" fill="#FFFFFF" />
+  </g>
+</svg>

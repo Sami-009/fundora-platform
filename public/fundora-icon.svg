@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fundoraGrad" x1="6" y1="58" x2="58" y2="6" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="55%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="fundoraGlow" x1="18" y1="18" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean icon mark without background container (for inline use and navbar icon) -->
+  <!-- Primary ascending spine -->
+  <path
+    d="M17 48V20C17 15.5817 20.5817 12 25 12H44C46.7614 12 49 14.2386 49 17C49 19.7614 46.7614 22 44 22H26.5V48C26.5 50.4853 24.4853 52.5 22 52.5C19.5147 52.5 17 50.4853 17 48Z"
+    fill="url(#fundoraGrad)"
+  />
+  
+  <!-- Dynamic forward connection wing (representing founder to investor bridge) -->
+  <path
+    d="M26 29H40C42.2091 29 44 30.7909 44 33C44 35.2091 42.2091 37 40 37H26V29Z"
+    fill="url(#fundoraGlow)"
+  />
+
+  <!-- Intelligence convergence point (ascending beacon) -->
+  <circle cx="44" cy="17" r="4.5" fill="#38BDF8" />
+  <circle cx="44" cy="17" r="2" fill="#FFFFFF" />
+</svg>
