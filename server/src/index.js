@@ -74,7 +74,7 @@ export const createApp = () => {
 
   if (env.nodeEnv === 'production') {
     app.use(express.static(distDir));
-    app.get('*', (req, res, next) => {
+    app.get('/{*splat}', (req, res, next) => {
       if (req.path.startsWith('/api')) return next();
       res.sendFile(path.join(distDir, 'index.html'));
     });
